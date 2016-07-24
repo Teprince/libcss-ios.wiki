@@ -26,9 +26,7 @@ Take "flex" for example:*
 ~~~
   *Note: the order of emum & string must be the same*
   
- 2 Add parse code
-  
-  * Add flex.c in libcss/src/parse/properties 
+ 2 Add flex.c in libcss/src/parse/properties 
   
 ~~~
 	css_error css__parse_flex(css_language *c,
@@ -49,8 +47,7 @@ Take "flex" for example:*
 ~~~
 
 
-
-  * Add property handler in libcss/src/parse/properties/properties.c
+ 4 Add property handler in libcss/src/parse/properties/properties.c
 
 ~~~
 	const css_prop_handler property_handlers[LAST_PROP + 1 - FIRST_PROP] =
